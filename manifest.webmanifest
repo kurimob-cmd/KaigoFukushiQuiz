@@ -1,0 +1,18 @@
+{
+  "name": "介護福祉士 過去問クイズ",
+  "short_name": "介護福祉士",
+  "lang": "ja",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#eef6f3",
+  "theme_color": "#2f7d6b",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
